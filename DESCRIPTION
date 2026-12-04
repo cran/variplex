@@ -1,0 +1,87 @@
+Package: variplex
+Type: Package
+Title: Analysis of Strong Dependency and Conflict Graphs of Variability
+        Models
+Version: 0.1.0
+Authors@R: c(
+    person("Rubén", "Heradio", email = "rheradio@issi.uned.es", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-7131-0482", "first author of Strong4VM and BoneDigger")),
+    person("Luis", "Cambelo", role = c("ctb", "cph"), comment = "Strong4VM and BoneDigger"),
+    person(c("Miguel", "A."), "Olivero", role = c("ctb", "cph"), comment = "Strong4VM"),
+    person(c("José", "Manuel"), "Sánchez Ruíz", role = c("ctb", "cph"), comment = "Strong4VM"),
+    person("Alberto", "Pérez García-Plaza", role = c("ctb", "cph"), comment = "Strong4VM"),
+    person("David", "Fernández Amorós", role = c("ctb", "cph"), comment = "Strong4VM"),
+    person("Gilles", "Audemard", role = c("ctb", "cph"), comment = "Glucose SAT solver"),
+    person("Laurent", "Simon", role = c("ctb", "cph"), comment = "Glucose SAT solver"),
+    person("Niklas", "Eén", role = c("ctb", "cph"), comment = "MiniSat, on which Glucose is based"),
+    person("Niklas", "Sörensson", role = c("ctb", "cph"), comment = "MiniSat, on which Glucose is based"),
+    person("Dictino", "Chaos", role = c("ctb", "cph"), comment = "BoneDigger backbone solver"),
+    person("Terence", "Parr", role = c("ctb", "cph"), comment = "ANTLR 4 C++ runtime"),
+    person("Sam", "Harwell", role = c("ctb", "cph"), comment = "ANTLR 4 C++ runtime"),
+    person("The ANTLR Project", role = "cph", comment = "ANTLR 4 C++ runtime"),
+    person("The UVL parser contributors", role = "cph",
+           comment = "UVL grammar from which the parser in src/s4/uvl2dimacs/parser was generated")
+  )
+Description: Computes and analyses the strong binary relationships of a
+    variability model (a feature model, or the configuration space of a
+    system such as the 'Linux' kernel): which features require others,
+    which exclude each other and of which pairs at least one must be
+    selected, in every valid configuration. Models are read in the
+    Universal Variability Language (UVL) or as Boolean formulas in
+    DIMACS format, such as those that 'KMax', 'KConfigReader',
+    'KconfigSampler' or 'TraVarT' produce from other notations. A
+    satisfiability solver ('Glucose') finds the relationships; the
+    resulting graphs are written as Pajek files and analysed with more
+    than one hundred functions that return tibbles: atomic sets,
+    hierarchy, conflicts, configuration and team planning, combinatorial
+    testing, network patterns and the evolution of a model through its
+    versions. Rules that involve three or more features at once are not
+    represented in the graphs. UVL models are translated into Boolean
+    logic as in Heradio et al. (2027) <doi:10.1016/j.scico.2026.103549>,
+    the graphs are computed as in Heradio et al. (2026)
+    <doi:10.1016/j.softx.2026.102663> and analysed as networks as in
+    Sánchez-Ruiz et al. (2026) <doi:10.1007/978-3-032-40763-4_18>. A
+    companion data set of graphs for 5,709 models is described in Heradio
+    et al. (2026) <doi:10.5281/zenodo.17277788>.
+License: LGPL-3
+URL: https://rheradio.github.io/variplex/,
+        https://github.com/rheradio/variplex,
+        https://github.com/rheradio/strong4vm
+BugReports: https://github.com/rheradio/variplex/issues
+Depends: R (>= 4.1.0)
+Imports: dplyr, igraph, jsonlite, Matrix, methods, Rcpp, stats, tibble,
+        tools, utils
+Suggests: DiagrammeR, DiagrammeRsvg, ggplot2, knitr, rmarkdown, rsvg,
+        spelling, testthat (>= 3.0.0), withr
+LinkingTo: Rcpp
+SystemRequirements: C++17, GANAK (optional, for
+        vp_generate(representativeness = TRUE))
+VignetteBuilder: knitr
+Config/Needs/website: pkgdown
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: yes
+Packaged: 2026-11-12 15:37:30 UTC; rheradio
+Author: Rubén Heradio [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-7131-0482>, first author of Strong4VM
+    and BoneDigger),
+  Luis Cambelo [ctb, cph] (Strong4VM and BoneDigger),
+  Miguel A. Olivero [ctb, cph] (Strong4VM),
+  José Manuel Sánchez Ruíz [ctb, cph] (Strong4VM),
+  Alberto Pérez García-Plaza [ctb, cph] (Strong4VM),
+  David Fernández Amorós [ctb, cph] (Strong4VM),
+  Gilles Audemard [ctb, cph] (Glucose SAT solver),
+  Laurent Simon [ctb, cph] (Glucose SAT solver),
+  Niklas Eén [ctb, cph] (MiniSat, on which Glucose is based),
+  Niklas Sörensson [ctb, cph] (MiniSat, on which Glucose is based),
+  Dictino Chaos [ctb, cph] (BoneDigger backbone solver),
+  Terence Parr [ctb, cph] (ANTLR 4 C++ runtime),
+  Sam Harwell [ctb, cph] (ANTLR 4 C++ runtime),
+  The ANTLR Project [cph] (ANTLR 4 C++ runtime),
+  The UVL parser contributors [cph] (UVL grammar from which the parser in
+    src/s4/uvl2dimacs/parser was generated)
+Maintainer: Rubén Heradio <rheradio@issi.uned.es>
+Repository: CRAN
+Date/Publication: 2026-12-04 17:40:02 UTC
