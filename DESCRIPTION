@@ -2,7 +2,7 @@ Package: variplex
 Type: Package
 Title: Analysis of Strong Dependency and Conflict Graphs of Variability
         Models
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Rubén", "Heradio", email = "rheradio@issi.uned.es", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-7131-0482", "first author of Strong4VM and BoneDigger")),
@@ -63,7 +63,7 @@ Encoding: UTF-8
 Language: en-GB
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2026-11-12 15:37:30 UTC; rheradio
+Packaged: 2026-12-05 17:51:53 UTC; rheradio
 Author: Rubén Heradio [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0002-7131-0482>, first author of Strong4VM
     and BoneDigger),
@@ -84,4 +84,4 @@ Author: Rubén Heradio [aut, cre, cph] (ORCID:
     src/s4/uvl2dimacs/parser was generated)
 Maintainer: Rubén Heradio <rheradio@issi.uned.es>
 Repository: CRAN
-Date/Publication: 2026-12-04 17:40:02 UTC
+Date/Publication: 2026-12-07 08:30:02 UTC

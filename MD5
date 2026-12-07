@@ -1,6 +1,6 @@
-05a1069b13e3e1dd551fb47d273e7944 *DESCRIPTION
+9c07c7fc7cd8068b60a1cb123a99c128 *DESCRIPTION
 3ede332d15d0e70e8fe9412621c6044f *NAMESPACE
-0a70fe17559d1d665e29ac0b8c765831 *NEWS.md
+7bd7d7eb5da835ba8f7f4d8e47f74c16 *NEWS.md
 a899ca7a7ebee3dfe49e844f647354d9 *R/RcppExports.R
 79c2a3be7a7e7fb2e8624a031c51c005 *R/configuration.R
 fddafe60532b114503c49c7711dab61d *R/conflicts.R
@@ -758,7 +758,7 @@ c31d7fe69214f0a4984b677f2d437928 *src/s4/uvl2dimacs/backbone_solver/src/sat_inte
 dd8400ef169a1cb847152f2f24f095f3 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/core/Constants.h
 a13db1941be9318aed981840326278f3 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/core/Solver.cc
 4310f118cd063fa4f0000318bf48a46a *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/core/Solver.h
-8e42d9e67601972398cbe4472d92b1c8 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/core/SolverTypes.h
+4147b40281d0fb3ad136c7af73e95379 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/core/SolverTypes.h
 ad52c8d04213d53efafd22eea3bf0842 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/mtl/Alg.h
 c1cefd6448e38fcd05c2bafe56d4f9dc *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/mtl/Alloc.h
 7e10d8a2354ae7f65ed570435b3e3173 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/mtl/Heap.h
@@ -772,10 +772,10 @@ c7a142732aed9693392b750f3993d0c3 *src/s4/uvl2dimacs/backbone_solver/src/sat_solv
 43bd741b823ce06125dcdd62ecfc1bca *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/utils/Options.h
 259aff9622d9151b8287c19f13a0291e *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/utils/ParseUtils.h
 2e7921998bcc190e3bd2c55472ec4549 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/utils/System.cc
-60833440f37e756f4e76103835bb9ac4 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/utils/System.h
+5b690d88b7bdda0f4e34504626721dbc *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/glucose_3_0/utils/System.h
 878eeefb2214c36db1f068609e7ce90a *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/LICENSE
 cacc25731adda918037b6eab67e87c44 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/minisat/core/Solver.h
-15149aef221094b521206deff526986c *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/minisat/core/SolverTypes.h
+529c840ee72fc24f432201d929938661 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/minisat/core/SolverTypes.h
 5dc95e7e98f305e5f4b63af0e57a03ca *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/minisat/mtl/Alg.h
 d4447e89c7079224db4baa2f5e8e7d22 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/minisat/mtl/Alloc.h
 a11a93a7bbedb4f54bbeb33fd1cb1f15 *src/s4/uvl2dimacs/backbone_solver/src/sat_solvers/minisat_2_2_0/minisat/mtl/Heap.h
